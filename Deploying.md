@@ -8,6 +8,6 @@ git fetch && git pull origin dev
 git checkout master
 git pull origin master
 git reset --hard dev 
-git tag [TAG]
+npm version [major,minor,patch]
 git push origin master --force --tags
 ```
