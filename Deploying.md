@@ -14,8 +14,8 @@ git push origin master --force --tags
 
 How it works:
 
-The app is built to the `./dist/public` directory, and zipped.  
-Azure's zip upload endpoint is used to upload and unzip to the `public` directory so it can be served by the backend. Docs are [here](https://github.com/projectkudu/kudu/wiki/REST-API#zip).  
-Note: the recommended api for deployment is zipdeploy. This is used for the backend; it cannot be used for frontend also because it wipes the previous deployment.  
-The parent directory of `public` is where the api repo is deployed to using zipdeploy.  
+The app is built to the `./dist/public` directory, and zipped. Azure's zip upload endpoint is used to upload and unzip to the `public` directory so it can be served by the backend. Docs are [here](https://github.com/projectkudu/kudu/wiki/REST-API#zip).  
+
+Note: the recommended API for deployment is zipdeploy. This is used for the backend; it cannot be used for frontend also because it wipes the previous deployment.  
+The parent directory of `public` is where the API repo is deployed to using zipdeploy.  
 `deploy.sh` requires user credentials in the environment variables. Read about creating/updating user credentials [here](https://docs.microsoft.com/en-us/azure/app-service/deploy-configure-credentials#userscope). 
