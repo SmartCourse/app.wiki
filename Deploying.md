@@ -6,7 +6,7 @@ Please follow below steps:
 git checkout dev && git pull origin dev
 npm version [major,minor,patch]
 git checkout master && git pull origin master
-git reset --hard origin/dev 
+git merge dev
 git push origin master --tags && git push
 git checkout dev && git push
 ```
