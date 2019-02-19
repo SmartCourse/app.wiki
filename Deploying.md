@@ -3,13 +3,12 @@ Ensure you lodge a PR that gets approval from one of the admins into the develop
 Please follow below steps:
 
 ```bash
-git checkout dev
-git fetch && git pull origin dev
-git checkout master
-git pull origin master
-git reset --hard dev 
+git checkout dev && git pull origin dev
 npm version [major,minor,patch]
-git push origin master --force --tags
+git checkout master && git pull origin master
+git reset --hard origin/dev 
+git push origin master --tags && git push
+git checkout dev && git push
 ```
 
 How it works:
